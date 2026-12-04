@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>キーワード検索アプリ</title>
+  <title>勉強用語カードアプリ</title>
   <link rel="stylesheet" href="style.css">
   <script src="app.js" defer></script>
 </head>
@@ -11,21 +11,21 @@
 <main>
   <header>
     <p class="eyebrow">LLM APP INTRO / 2026</p>
-    <h1>キーワード検索アプリ</h1>
-    <p>質問から検索語を取り出して授業資料を探し、その資料をもとにLLMが答えます。</p>
+    <h1>勉強用語カードアプリ</h1>
+    <p>用語を入力すると、自作の用語メモから探して、その範囲内で一問一答カードを作ります。</p>
   </header>
-  <p>質問と見つかった資料を外部APIへ送信します。</p>
+  <p>入力した用語と見つかった用語メモを外部APIへ送信します。個人情報や秘密情報は入力しないでください。</p>
 
   <form id="question-form">
-    <label for="question">質問</label>
-    <textarea id="question" maxlength="500" required rows="3" placeholder="学習と推論の違いは？"></textarea>
+    <label for="question">用語や質問</label>
+    <textarea id="question" maxlength="500" required rows="3" placeholder="鎌倉幕府とは？"></textarea>
     <button id="send-button" type="submit">質問する</button>
   </form>
   <p id="status" role="status" aria-live="polite"></p>
 
   <section>
-    <h2>回答</h2>
-    <div id="answer">質問すると、ここに回答が表示されます。</div>
+    <h2>カード</h2>
+    <div id="answer">用語を入力すると、ここにカードが表示されます。</div>
   </section>
 
   <section>
@@ -35,7 +35,7 @@
   </section>
 
   <section>
-    <h2>LLMに渡した資料</h2>
+    <h2>LLMに渡した用語メモ</h2>
     <p>回答に付いた資料IDと本文を見比べてください。資料を渡しても、回答が正しいとは限りません。</p>
     <ul id="sources"></ul>
   </section>
